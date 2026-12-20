@@ -4,6 +4,8 @@
         "UpdateSourcePlatform": "All",
         "UpdateSource": "SteamCMD",
         "UpdateSourceData": "5677890",
+        "UpdateSourceArgs": "5416430",
+        "ForceDownloadPlatform": "Windows",
         "SkipOnFailure": false
     }
 ]
