@@ -1,0 +1,9 @@
+[
+    {
+        "UpdateStageName": "Download The Hero's Legacy Dedicated Server (Windows build)",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "5677890",
+        "SkipOnFailure": false
+    }
+]
